@@ -50,13 +50,25 @@ The platform covers outpatient and inpatient workflows, appointments, patient in
 </tr>
 </table>
 
-## This Repository
+## What PakHims Helps You Manage
 
-This repository contains the **public-facing PakHims frontend**, including the homepage, module showcases, features, pricing, policy pages, and demo-request interface.
+PakHims connects patient care and hospital administration through a centralized workspace. It helps hospital teams organize appointments, access patient records, coordinate clinical departments, and manage everyday financial and administrative work.
 
-The authenticated hospital dashboard and its backend are maintained separately and are **not included** in this repository.
+### Patient Care
 
-Original dashboard screenshots and video are omitted from this public source edition. Neutral placeholders and generic demo patient labels are used in their place. The layout and interaction code are retained, so the local preview differs from the original site where those media assets appeared.
+Manage appointments, review patient history, and coordinate outpatient consultations and inpatient admissions. Connected records help teams follow a patient's journey across hospital services.
+
+### Clinical Operations
+
+Bring OPD, IPD, laboratory, and blood-bank workflows into the same system, helping departments coordinate their daily activities.
+
+### Billing and Administration
+
+Manage patient billing, accounts, insurance-related workflows, and employee information alongside clinical operations.
+
+### Centralized Hospital Dashboard
+
+After signing in, hospital teams access the application dashboard to work with the system's modules. The public website introduces the platform, explains its features and plans, and provides a route to dashboard access and demo enquiries.
 
 ## Frontend Technology
 
