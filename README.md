@@ -105,5 +105,5 @@ PakHims branding and source belong to their respective owners. No reuse license 
 ---
 
 <p align="center">
-<a href="https://pakhims.com/"><strong>Explore PakHims</strong></a> / <a href="https://app.pakhims.com/login">Open dashboard login</a>
+<a href="https://pakhims.com/"><img src="./docs/visit-platform.svg" width="156" height="40" alt="Explore PakHims"></a> <a href="https://app.pakhims.com/login"><img src="./docs/dashboard-login.svg" width="168" height="40" alt="Dashboard login"></a>
 </p>
