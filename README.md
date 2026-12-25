@@ -1,8 +1,9 @@
 <div align="center">
 
-<a href="https://pakhims.com/"><img src="./public/img/pak-hims-logo.png" width="240" alt="PakHims"></a>
-
-# Hospital Management System
+<h3 align="center">
+<a href="https://pakhims.com/"><img src="./public/img/pak-hims-logo.png" width="200" alt="PakHims"></a><br>
+Hospital Management System
+</h3>
 
 ### Connected care. Organized operations.
 
