@@ -73,13 +73,30 @@ After signing in, hospital teams access the application dashboard to work with t
 ## Technology Stack
 
 <p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="36" height="36" alt="React"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg" width="36" height="36" alt="MongoDB" title="MongoDB"> &nbsp;
+<img src="https://cdn.simpleicons.org/express/E6EDF3" width="36" height="36" alt="Express.js" title="Express.js"> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="36" height="36" alt="React" title="React"> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js" title="Node.js"> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js" title="Next.js"> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript"> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS"> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" title="JavaScript">
 </p>
 
-**Next.js 16 / React 19 / TypeScript / Tailwind CSS 4 / Framer Motion / GSAP / Lenis / Lucide React**
+**MongoDB / Express.js / React / Node.js / Next.js / TypeScript / Tailwind CSS**
+
+<table width="100%">
+<thead><tr><th align="left" width="240">Platform layer</th><th align="left" width="1000">Technologies</th></tr></thead>
+<tbody>
+<tr><td><strong>Hospital Dashboard</strong></td><td>React / JavaScript</td></tr>
+<tr><td><strong>Backend &amp; APIs</strong></td><td>Node.js / Express.js</td></tr>
+<tr><td><strong>Database</strong></td><td>MongoDB</td></tr>
+<tr><td><strong>Public Website</strong></td><td>Next.js 16 / React 19 / TypeScript / Tailwind CSS 4</td></tr>
+<tr><td><strong>Website Motion &amp; UI</strong></td><td>Framer Motion / GSAP / Lenis / Lucide React</td></tr>
+</tbody>
+</table>
+
+The hospital application uses the **MERN stack**, while the public website uses **Next.js** for its pages and product experience.
 
 ## Ownership
 
