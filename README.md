@@ -70,7 +70,7 @@ Manage patient billing, accounts, insurance-related workflows, and employee info
 
 After signing in, hospital teams access the application dashboard to work with the system's modules. The public website introduces the platform, explains its features and plans, and provides a route to dashboard access and demo enquiries.
 
-## Frontend Technology
+## Technology Stack
 
 <p>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js"> &nbsp;
@@ -80,8 +80,6 @@ After signing in, hospital teams access the application dashboard to work with t
 </p>
 
 **Next.js 16 / React 19 / TypeScript / Tailwind CSS 4 / Framer Motion / GSAP / Lenis / Lucide React**
-
-These technologies describe the published frontend. This repository does not document the private dashboard's backend stack.
 
 ## Ownership
 
