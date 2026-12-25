@@ -83,55 +83,6 @@ After signing in, hospital teams access the application dashboard to work with t
 
 These technologies describe the published frontend. This repository does not document the private dashboard's backend stack.
 
-## Run Locally
-
-Use Node.js 20.9 or later and npm.
-
-```sh
-npm ci --ignore-scripts
-npm run dev
-```
-
-Open **http://localhost:3000**.
-
-### Production Build
-
-```sh
-npm run build
-npm start
-```
-
-### Code Checks
-
-```sh
-npm run lint
-```
-
-Lint completes with warnings for existing code, including image optimization and unused imports.
-
-## Demo Requests
-
-Demo submissions are disabled by default in this public copy. The endpoint returns a clear disabled response until an authorized deployment configures its server-side integration.
-
-To configure a deployment, copy `.env.example` to `.env.local` and set `PAKHIMS_DEMO_API_URL` to the authorized submission endpoint. Keep credentials and environment files out of Git. Server-only secrets must not use the `NEXT_PUBLIC_` prefix.
-
-## Project Structure
-
-```text
-pakhims/
-|-- src/
-|   |-- app/                 # Public pages and demo API route
-|   |-- components/
-|       |-- layout/          # Header and footer
-|       |-- sections/        # Product and module showcases
-|       |-- ui/              # Shared interface components
-|-- public/                  # Logos and neutral placeholder assets
-|-- docs/                    # README button assets
-|-- .env.example             # Empty integration configuration
-|-- package.json
-|-- README.md
-```
-
 ## Ownership
 
 PakHims branding and source belong to their respective owners. No reuse license is granted by this repository. Public code access does not grant access to the hospital application or its data.
